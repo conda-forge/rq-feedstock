@@ -1,6 +1,6 @@
 context:
   name: "rq"
-  version: "3.0.1"
+  version: "3.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/rq-${{ version }}.tar.gz
-  sha256: 2a030c133ccbe71908d04f1df10e97ac2a3d482d5e0f382a0c12deb30e5ba3ec
+  sha256: 34c72fd08421a4271bc64257041ec1de3a82f0522e3b9434a1aa370e3910b71c
 
 build:
   number: 0
